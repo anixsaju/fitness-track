@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">CampusFit</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_week">Week</string>
+
+    <!-- Top bar & Clear all -->
+    <string name="action_clear_all">Clear all data</string>
+    <string name="clear_dialog_title">Clear all data?</string>
+    <string name="clear_dialog_message">This permanently deletes all saved activity entries and water logs, and resets your daily goal to 30 minutes.</string>
+    <string name="clear_dialog_confirm">Clear all</string>
+    <string name="clear_dialog_cancel">Cancel</string>
+    <string name="clear_all_done">All data cleared</string>
+
+    <!-- Today screen -->
+    <string name="today_eyebrow">Today</string>
+    <string name="today_active_label">Active minutes</string>
+    <string name="today_goal_format">of %1$d min goal</string>
+    <string name="today_edit_goal">Edit goal</string>
+    <string name="today_edit_goal_cd">Edit daily active minutes goal, currently %1$d minutes</string>
+    <string name="today_goal_reached">Goal reached</string>
+    <string name="today_goal_percent">%1$d%%</string>
+    <string name="today_remaining_format">%1$d min left</string>
+    <string name="today_ring_cd">%1$d active minutes out of %2$d minute daily goal, %3$d percent</string>
+
+    <!-- Water card -->
+    <string name="water_section_title">Hydration</string>
+    <string name="water_ml_unit">mL</string>
+    <string name="water_add_250">+250 mL</string>
+    <string name="water_add_250_cd">Add 250 milliliters of water</string>
+    <string name="water_undo">Undo</string>
+    <string name="water_undo_cd">Undo last water drink logged today</string>
+    <string name="water_glass_singular">1 drink today</string>
+    <string name="water_glass_plural">%1$d drinks today</string>
+    <string name="water_empty_hint">Tap +250 mL after each glass.</string>
+
+    <!-- Primary CTA & Entries -->
+    <string name="action_log_activity">Log activity</string>
+    <string name="today_entries_title">Logged today</string>
+    <string name="today_entries_empty_title">No activities yet</string>
+    <string name="today_entries_empty_body">Fit in a quick walk, rally, or gym session between lectures and log it here.</string>
+    <string name="entry_minutes_format">%1$d min</string>
+    <string name="entry_delete_cd">Delete %1$s, %2$d minutes</string>
+    <string name="entry_deleted_snackbar">Removed %1$s (%2$d min)</string>
+    <string name="action_undo">Undo</string>
+
+    <!-- Activity types -->
+    <string name="activity_walking">Walking</string>
+    <string name="activity_cycling">Cycling</string>
+    <string name="activity_badminton">Badminton</string>
+    <string name="activity_gym">Gym</string>
+    <string name="activity_other">Other</string>
+
+    <!-- Log activity sheet -->
+    <string name="sheet_log_title">Log activity</string>
+    <string name="sheet_log_subtitle">Choose an activity and enter whole minutes.</string>
+    <string name="sheet_type_label">Activity</string>
+    <string name="sheet_minutes_label">Minutes (1–1440)</string>
+    <string name="sheet_minutes_placeholder">e.g. 20</string>
+    <string name="sheet_save">Save activity</string>
+    <string name="sheet_cancel">Cancel</string>
+    <string name="error_minutes_required">Enter minutes as a whole number from 1 to 1440.</string>
+    <string name="error_minutes_whole">Use whole minutes only (no decimals or symbols).</string>
+    <string name="error_minutes_range">Enter a value between 1 and 1440 minutes.</string>
+
+    <!-- Edit goal dialog -->
+    <string name="goal_dialog_title">Daily goal</string>
+    <string name="goal_dialog_subtitle">Set your target active minutes per day (1–1440).</string>
+    <string name="goal_input_label">Daily goal (minutes)</string>
+    <string name="goal_save">Save goal</string>
+
+    <!-- Week screen -->
+    <string name="week_eyebrow">Last 7 days</string>
+    <string name="week_total_label">Weekly total</string>
+    <string name="week_minutes_unit">min</string>
+    <string name="week_water_summary">%1$d mL water this week</string>
+    <string name="week_goal_line_label">Goal %1$d</string>
+    <string name="week_empty_title">Quiet week so far</string>
+    <string name="week_empty_body">All seven days start at 0 min. Log an activity on the Today tab to build your week.</string>
+    <string name="week_day_water_format">%1$d mL water</string>
+    <string name="week_day_active_format">%1$d min active</string>
+    <string name="week_day_no_entries">No activities logged on this day.</string>
+    <string name="week_bar_cd">%1$s, %2$d active minutes%3$s</string>
+    <string name="week_bar_selected_suffix">, selected</string>
+</resources>
